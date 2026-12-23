@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Adil 👋
+# Hi, I'm Muhammad Pirzada 👋
 
 **Postgraduate Doctoral Researcher · University of Manchester**<br>
 Software Verification · Formal Methods · Large Language Models
