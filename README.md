@@ -1,48 +1,89 @@
-## adilanwar2399's Github Profile
+<div align="center">
 
-[![Adil's github stats](https://github-stats-extended.vercel.app/api?username=adilanwar2399)](https://github.com/stats-organization/github-stats-extended)
+# Hi, I'm Adil 👋
 
-### Hi there 👋
+**Postgraduate Doctoral Researcher · University of Manchester**<br>
+Software Verification · Formal Methods · Large Language Models
 
-- 🔭 I’m currently working on: https://github.com/adilanwar2399/ESBMC-ibmc.git
-- 🌱 I’m currently learning:
-- ⇒ Prompt Engineering Techniques
-- ⇒ Invariant Synthesis Techniques
-- ⇒ Bounded Model Checking Theory
-- ⇒ Software Verification Theory
-- ⇒ SMT Solvers Theory
-- 💬 Ask me about: Bounded Model Checking, Invariant Generation, Prompt Engineering Techniques, LLMs and Software Verification.
-- 📫 How to reach me:
-- ⇒ Email: muhammad.pirzada@postgrad.manchester.ac.uk
+[![Email](https://img.shields.io/badge/Email-muhammad.pirzada%40postgrad.manchester.ac.uk-0A66C2?style=flat-square)](mailto:muhammad.pirzada@postgrad.manchester.ac.uk)
+[![ASE '24 paper](https://img.shields.io/badge/ASE%20'24-LLM--Generated%20Invariants-B31B1B?style=flat-square)](https://doi.org/10.1145/3691620.3695512)
+[![ESBMC ibmc](https://img.shields.io/badge/Tool-ESBMC%20ibmc-2EA043?style=flat-square&logo=github)](https://github.com/adilanwar2399/ESBMC-ibmc)
 
----------------------------------------------------------------------------------------------------------------------------------------------------
+</div>
 
-Hi, my name is Adil and welcome to my github page. Here you will find my contributions. 
+## About me
 
-I am a Postgraduate Doctoral Researcher at the University of Manchester. I am a software engineer with a specialisation in computer security. I am proficient in many programming languages like: python, java, c and c++. My research areas involve: Software Security and Verification, Formal Methods (Automated Reasoning) and Artificial Intelligence (LLMs).
+I'm a software engineer specialising in computer security, now doing doctoral research at the University of Manchester. My work combines **automated reasoning** and **LLMs** to verify software: using language models to generate loop invariants, then checking them with theorem provers so the results stay sound.
 
-## Contributions
-```
+## Research
+
+| Currently working on | Currently learning | Ask me about |
+| :-- | :-- | :-- |
+| [ESBMC ibmc](https://github.com/adilanwar2399/ESBMC-ibmc): invariant-based bounded model checking | Prompt engineering<br>Invariant synthesis<br>Bounded model checking theory<br>Software verification theory<br>SMT solver theory | Bounded model checking<br>Invariant generation<br>Prompt engineering<br>LLMs for software verification |
+
+## Featured project
+
+<a href="https://github.com/adilanwar2399/ESBMC-ibmc">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=adilanwar2399&repo=ESBMC-ibmc&theme=dark_github_repocard" />
+    <img alt="ESBMC ibmc repository" src="https://github-stats-extended.vercel.app/api/pin/?username=adilanwar2399&repo=ESBMC-ibmc&theme=light_github_repocard" />
+  </picture>
+</a>
+
+## Publications
+
+**LLM-Generated Invariants for Bounded Model Checking Without Loop Unrolling**<br>
+Muhammad A. A. Pirzada, Giles Reger, Ahmed Bhayat, Lucas C. Cordeiro<br>
+*Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering (ASE '24)*, pp. 1395–1407, Sacramento, CA, USA<br>
+[Paper (DOI)](https://doi.org/10.1145/3691620.3695512) · [Tool](https://github.com/adilanwar2399/ESBMC-ibmc)
+
+> Instead of unrolling loops, ESBMC ibmc replaces each loop in the control flow graph with a node that asserts LLM-generated invariants, checked by a first-order theorem prover. This verifies programs with unbounded loops that state-of-the-art verifiers could not.
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
 @inproceedings{10.1145/3691620.3695512,
-author = {Pirzada, Muhammad A. A. and Reger, Giles and Bhayat, Ahmed and Cordeiro, Lucas C.},
-title = {LLM-Generated Invariants for Bounded Model Checking Without Loop Unrolling},
-year = {2024},
-isbn = {9798400712487},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3691620.3695512},
-doi = {10.1145/3691620.3695512},
-abstract = {We investigate a modification of the classical Bounded Model Checking (BMC) procedure that does not handle loops through unrolling but via modifications to the control flow graph (CFG). A portion of the CFG representing a loop is replaced by a node asserting invariants of the loop. We generate these invariants using Large Language Models (LLMs) and use a first-order theorem prover to ensure the correctness of the generated statements. We thus transform programs to loop-free variants in a sound manner. Our experimental results show that the resulting tool, ESBMC ibmc, is competitive with state-of-the-art formal verifiers for programs with unbounded loops, significantly improving the number of programs verified by the industrial-strength software verifier ESBMC and verifying programs that state-of-the-art software verifiers such as SeaHorn and VeriAbs could not.},
-booktitle = {Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering},
-pages = {1395–1407},
-numpages = {13},
-keywords = {program verification, large language models, bounded model checking, invariant generation},
-location = {Sacramento, CA, USA},
-series = {ASE '24}
+  author    = {Pirzada, Muhammad A. A. and Reger, Giles and Bhayat, Ahmed and Cordeiro, Lucas C.},
+  title     = {LLM-Generated Invariants for Bounded Model Checking Without Loop Unrolling},
+  year      = {2024},
+  isbn      = {9798400712487},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3691620.3695512},
+  doi       = {10.1145/3691620.3695512},
+  booktitle = {Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering},
+  pages     = {1395--1407},
+  numpages  = {13},
+  keywords  = {program verification, large language models, bounded model checking, invariant generation},
+  location  = {Sacramento, CA, USA},
+  series    = {ASE '24}
 }
 ```
 
-## Contributions' Snake
+</details>
+
+## Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+## GitHub stats
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=adilanwar2399&show_icons=true&hide_border=true&theme=dark_github" />
+    <img alt="Adil's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=adilanwar2399&show_icons=true&hide_border=true&theme=light_github" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=adilanwar2399&layout=compact&langs_count=6&hide_border=true&theme=dark_github" />
+    <img alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=adilanwar2399&layout=compact&langs_count=6&hide_border=true&theme=light_github" height="165" />
+  </picture>
+</p>
+
+## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adilanwar2399/adilanwar2399/output/github-snake-dark.svg" />
