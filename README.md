@@ -11,7 +11,7 @@ Software Verification · Formal Methods · Large Language Models
 
 </div>
 
-## About me
+## About Me
 
 I'm a software engineer specialising in computer security, now doing doctoral research at the University of Manchester. My work combines **automated reasoning** and **LLMs** to verify software: using language models to generate loop invariants, then checking them with theorem provers so the results stay sound.
 
@@ -21,7 +21,7 @@ I'm a software engineer specialising in computer security, now doing doctoral re
 | :-- | :-- | :-- |
 | [ESBMC ibmc](https://github.com/adilanwar2399/ESBMC-ibmc): invariant-based bounded model checking | Prompt engineering<br>Invariant synthesis<br>Bounded model checking theory<br>Software verification theory<br>SMT solver theory | Bounded model checking<br>Invariant generation<br>Prompt engineering<br>LLMs for software verification |
 
-## Featured project
+## Featured Project
 
 <a href="https://github.com/adilanwar2399/ESBMC-ibmc">
   <picture>
@@ -70,7 +70,7 @@ Muhammad A. A. Pirzada, Giles Reger, Ahmed Bhayat, Lucas C. Cordeiro<br>
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-## GitHub stats
+## GitHub Stats
 
 <p>
   <picture>
@@ -83,7 +83,7 @@ Muhammad A. A. Pirzada, Giles Reger, Ahmed Bhayat, Lucas C. Cordeiro<br>
   </picture>
 </p>
 
-## GitHub activity
+## GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adilanwar2399/adilanwar2399/output/github-snake-dark.svg" />
