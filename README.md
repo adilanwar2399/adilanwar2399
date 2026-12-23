@@ -17,7 +17,7 @@ I'm a software engineer specialising in computer security, now doing doctoral re
 
 ## Research
 
-| Currently working on | Currently learning | Ask me about |
+| Projects | Currently learning | Ask me about |
 | :-- | :-- | :-- |
 | [ESBMC ibmc](https://github.com/adilanwar2399/ESBMC-ibmc): invariant-based bounded model checking | Prompt engineering<br>Invariant synthesis<br>Bounded model checking theory<br>Software verification theory<br>SMT solver theory | Bounded model checking<br>Invariant generation<br>Prompt engineering<br>LLMs for software verification |
 
